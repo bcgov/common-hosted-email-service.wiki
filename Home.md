@@ -3,6 +3,7 @@ Welcome to the common-hosted-email-service wiki!
 If you would like to learn about the this service and find out how to get access to use it please refer to the following:  
 - API Documentation: https://ches-master-9f0fbe-prod.pathfinder.gov.bc.ca/api/v1/docs/  
 - Showcase Application https://mssc.pathfinder.gov.bc.ca/mssc/
+- Performance Dashboard: [CHES Metabase Dashboard (Public)](http://metabase-9f0fbe-prod.pathfinder.gov.bc.ca/public/dashboard/a8fb64fe-ebdd-4489-9ccc-3aafecdaecc9)
 
 Steps to gain Access and starting using the API:  
 1. Try out the Showcase app https://mssc.pathfinder.gov.bc.ca/mssc/ to see the capabilities of what you could build with access to CHES API  
