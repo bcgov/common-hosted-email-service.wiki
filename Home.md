@@ -5,4 +5,4 @@ If you would like to learn about this service and find out how to get access to 
 - Showcase Application https://mssc.pathfinder.gov.bc.ca/mssc/
 - Performance Dashboard: [CHES Metabase Dashboard (Public)](http://metabase-9f0fbe-prod.pathfinder.gov.bc.ca/public/dashboard/a8fb64fe-ebdd-4489-9ccc-3aafecdaecc9)
 
-> Read more about the [Onboarding Process]()
+> Read more about the [Onboarding Process](https://github.com/bcgov/nr-get-token/wiki/Onboarding-Process)
