@@ -2,8 +2,16 @@
 
 All email messages that flow through the CHES service will go through the following states. When you query the `/status` endpoints for your specific messages, you will find that the message will reside in one of the following (colored) statuses as shown below:
 
-![Status States](images/ches_infra_status_states.png)  
+![CHES Status States](images/ches_infra_status_states.png)  
 **Figure 1 - The states and valid transitions a message can have**
+
+## Statuses
+
+- `accepted` - The message has been recognized by CHES and registered into the system
+- `pending` - The message is waiting to be processed
+- `completed` - The message has been dispatched to the SMTP server successfully
+- `cancelled` - The message has been cancelled by the client before it could dispatch
+- `failed` - The message failed to dispatch to the SMTP server
 
 After you issue an `/email` or `/merge` request and get an HTTP 201 Accepted, the message will eventually automatically transition through the other states as shown above.
 
