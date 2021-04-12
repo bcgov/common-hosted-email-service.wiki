@@ -28,7 +28,7 @@ In order to reliably track the status of email messages as they flow through CHE
 
 The database schema is relatively straight forwards as most of it focuses on tracking and event logging. Each interaction with CHES will be assigned a unique `transactionId` or shorthand `txId` and written into the `trxn` table. Every transaction can have one or more uniquely associated `messageId` or shorthand `msgId`. Each message id represents a unique email message in the system, and the `message` table contains all the directly relevant information representing that message.
 
-The `queue` table is an append-only table which focuses on only recording when a message has changed states within the system, and for what reason. The queue state flow will be discussed in further detail in the [following section](#message-queue-state-machine). The `status` table is also an append-only table which focuses on only recording when a message has changed states within the system, and for what reason. However, unlike the queue table, the message table is much less technical and instead focuses on the more general statuses as explained in the [Message Statuses](Message-Status) page.
+The `queue` table is an append-only table which focuses on only recording when a message has changed states within the system, and for what reason. The queue state flow will be discussed in further detail on the [message queue state machine section](#message-queue-state-machine). The `status` table is also an append-only table which focuses on only recording when a message has changed states within the system, and for what reason. However, unlike the queue table, the message table is much less technical and instead focuses on the more general statuses as explained in the [Message Statuses](Message-Status) page.
 
 Both the `txId` and `msgId` are uniquely generated UUIDv4 identifiers created by the CHES API, whereas the `statusId` and `queueId` are serially generated numbers from the database. We use UUIDs for the transaction and message ids because we want to ensure that messages are evenly distributed within the UUIDv4 space and avoid leaking potential information that can come as a result of using a serially incrementing index number. Statuses and queue indices are never exposed in the API which is why we are able to use serial 32 bit incrementing integers instead.
 
@@ -38,5 +38,21 @@ The `statistic` table was formerly used to log what kind of incoming API operati
 
 ## Message Queue State Machine
 
+All email messages that flow through the CHES service will go through the following internal queue states. While these states are not directly visible through the `/status` endpoint, they will in most cases match and map to the statuses presented from that endpoint, albeit in less resolution and detail. The colored statuses should be somewhat analogous to what can be found from querying the status endpoint. The following diagram represents the entire state machine flow of what can happen to a message in CHES:
+
 ![CHES Queue States](images/ches_infra_queue_states.png)  
 **Figure 3 - The internal queue states and valid transitions a message can have**
+
+- `accepted` - The message has been recognized by CHES and written to the database
+- `enqueued` - The message has been added to the Redis Bull queue
+- `processing` - The message queue has begun processing this message
+- `delivered` - The message has received a valid response from the SMTP server
+- `completed` - The message has been dispatched to the SMTP server successfully and cleaned up
+- `cancelled` - The message has been cancelled by the client and cleaned up
+- `errored` - The message encountered an issue while processing
+- `failed` - The message failed to dispatch to the SMTP server for some reason
+- `promoted` - The message has been promoted by the client and should begin processing momentarily
+
+After you issue an `/email` or `/merge` request and get an HTTP 201 Accepted, the message will enter accepted state, and will eventually move through the other states automatically. The only exception is the promoted queue state, which only happens when a client calls the `/promote` endpoint in one of the other valid states that is promotable.
+
+Unlike the message status states, the message queue states represents every notable transition that can occur within the Redis Bull queue implementation. We track each transition event to the database as a transaction for operational reasons - mainly to trace and debug the general flow of messages and to understand what happened when.
