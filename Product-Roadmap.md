@@ -2,10 +2,24 @@
 
 Below is a rough outline of the features that we are targeting for CHES.
 
-## v1.0.0 - MVP: (TBD)
+## v0.1.0 - PoC: Direct Email
 
-* [x] TBD
+* [x] Send single email notifications
+* [x] Add attachments to emails
+* [x] Check email statuses
 
-## v1.1.0 - Post-MVP: (TBD)
+## v1.0.0 - MVP: Message queueing and scheduling, template merge support
 
-* [ ] TBD
+* [x] Send bulk email notifications with optional scheduled delays
+* [x] Implement robust queue and priority system
+* [x] Merge html email templating support
+* [x] Cancel scheduled and delayed emails
+
+## Ongoing Support - Post-MVP
+
+* [ ] ~~PGP Encryption support~~ (Incompatible Licenses)
+* [x] Implement Horizontal Autoscaling support
+* [x] Promote stuck or delayed emails to immediately dispatch
+* [ ] Add validation error number definitions
+* [ ] Message only (bodyless) email support
+* [ ] Implement rate limiting support
