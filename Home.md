@@ -9,7 +9,7 @@ Automate the submission of single or bulk email notifications and merge those em
 If you would like to learn about this service and find out how to get access to use it please refer to the following:  
 
 :page_facing_up: [API Documentation](https://ches.nrs.gov.bc.ca/api/v1/docs/)  
-:page_facing_up: [Showcase Application](https://mssc.pathfinder.gov.bc.ca/mssc/)  
+:page_facing_up: [Showcase Application](https://chess.apps.silver.devops.gov.bc.ca/app/)  
 :page_facing_up: [Performance Dashboard](https://ches-metabase.apps.silver.devops.gov.bc.ca/public/dashboard/6f388f95-dba7-4632-be4c-8855ee645f31)  
 :page_facing_up: [Best Practices](Best-Practices)
 
