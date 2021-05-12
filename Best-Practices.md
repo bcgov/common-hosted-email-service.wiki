@@ -23,7 +23,7 @@ While the CHES API is designed to be flexible and scale based on load demand, th
 | Recipient proxy address limit | 400 |
 | Message rate limit | 30 messages per minute |
 
-If your line of business is expecting to exceed the limits in the above table, please contact the OCIO Messaging Services team to discuss about your line of business needs and raising the limits as necessary.
+If your line of business is expecting to exceed the recommended limits in the above table, please contact the OCIO Messaging Services team at <MCS@gov.bc.ca> to discuss about your line of business needs and raising the limits as necessary.
 
 ## Spam Considerations
 
