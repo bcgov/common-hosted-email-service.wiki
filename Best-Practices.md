@@ -8,9 +8,9 @@ Behind the scenes, the Common Hosted Email Service dispatches SMTP email message
 
 ## CHES Usage
 
-When using CHES, only government messages are allowed. You should only be using domains that OCIO Exchange hosts such as `@gov.bc.ca` or one of the other 60 plus domains that they manage. If you have reqirements to send emails outside of that, please note that OCIO will not be updating their core SPF or DMARK records with client server IPs as that is not allowed.
+When using CHES, only government messages are allowed. You should only be using domains that OCIO Exchange hosts such as `@gov.bc.ca` or one of the other 60 plus domains that they manage. If you have reqirements to send emails outside of that, please note that OCIO will not be updating their core SPF, DMARC or DKIM records with client server IPs as that is not permitted.
 
-You can utilize an existing hosted address as the sender or open a iStore consulting order with Messaging to investigate setting up a separate domain for your custom sending needs. This has the benefit of configuring the SPF and DMARK records with your server IP addresses.
+Submit an iStore Office Productivity Consulting order with Messaging to investigate using an existing hosted domain or setting up a separate domain for your custom sending needs. This has the benefit of configuring the SPF, DMARC and DKIM records with your server IP addresses.
 
 ## Rate Limits
 
@@ -23,7 +23,7 @@ While the CHES API is designed to be flexible and scale based on load demand, th
 | Recipient proxy address limit | 400 |
 | Message rate limit | 30 messages per minute |
 
-If your line of business is expecting to exceed the recommended limits in the above table, please contact the OCIO Messaging Services team at <MCS@gov.bc.ca> to discuss about your line of business needs and raising the limits as necessary.
+If your line of business is expecting to exceed the limits in the above table, please contact the OCIO Messaging Services team through the Consulting order process at <MCS@gov.bc.ca> to discuss about your line of business needs and available options at the beginning of the build.
 
 ## Spam Considerations
 
