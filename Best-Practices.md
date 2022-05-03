@@ -25,6 +25,8 @@ While the CHES API is designed to be flexible and scale based on load demand, th
 
 Submit an **iStore Office Productivity Consulting Order** with Messaging at the beginning of the build if your line of business is expecting to exceed the limits in this table.
 
+CHES has no limit on number of attachments but each attachment is currently limited to 20mb (at least until we can integrate with COMS!) but the smtp server has a '100MB size attachment restriction'.  There are no restrictions on attached file types except the file needs to be encoded as 'base64', 'binary' or 'hex' encoding.
+
 ## Spam Considerations
 
 It's worth remembering that all every spam filter out there is different depending on the client or service you use. Here are some general recommendations:
