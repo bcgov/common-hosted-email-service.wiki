@@ -6,6 +6,8 @@ Automate the submission of single or bulk email notifications and merge those em
 
 ## Getting Started
 
+**There is a change to our onboarding process for the hosted CHES service. Before requesting your API credentials through GETOK, you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider). Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
+
 If you would like to learn about this service and find out how to get access to use it please refer to the following:  
 
 :page_facing_up: [API Documentation](https://ches.nrs.gov.bc.ca/api/v1/docs/)  
