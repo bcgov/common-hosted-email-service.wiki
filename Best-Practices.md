@@ -1,6 +1,8 @@
 # SMTP Best Practices
 
-Behind the scenes, the Common Hosted Email Service dispatches SMTP email messages to the `apps.smtp.gov.bc.ca` SMTP server which is managed by OCIO. Before you consider using CHES for your line of business needs, please take a moment to review the following information regarding the best practices and general fair use limits for the `apps.smtp.gov.bc.ca` SMTP server.
+Behind the scenes, the Common Hosted Email Service dispatches SMTP email messages to the `apps.smtp.gov.bc.ca` SMTP server which is managed by OCIO. Before you consider using CHES for your line of business needs, please review the following information regarding the best practices and general fair use limits for the `apps.smtp.gov.bc.ca` SMTP server.
+
+**There is a change to our onboarding process for the hosted CHES service. Before requesting your API credentials through GETOK, you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider). Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
 
 ## Resources
 
@@ -10,7 +12,9 @@ Behind the scenes, the Common Hosted Email Service dispatches SMTP email message
 
 When using CHES, only government messages are allowed. You should only be using domains that OCIO Exchange hosts such as `@gov.bc.ca` or one of the other 60 plus domains that they manage. If you have requirements to send emails outside of that, please note that OCIO will not be updating their core SPF, DMARC or DKIM records with client server IPs as that is not permitted.
 
-Submit an **iStore Office Productivity Consulting Order** with Messaging to investigate using an existing hosted domain or setting up a separate domain for your custom sending needs. This has the benefit of configuring the SPF, DMARC and DKIM records with your server IP addresses.
+Requests to CHES API must originate from an IP adress within the BC Government's SpanBC network. If your application is hosted outside of the SpanBC network (for example: in AWS or Azure) OCIO may be able to find you an alternate solution.
+
+Submit the **iStore Office Productivity Consulting Order** with Messaging to investigate using an existing hosted domain or setting up a separate domain for your custom sending needs. This has the benefit of configuring the SPF, DMARC and DKIM records with your server IP addresses.
 
 ## Rate Limits
 
