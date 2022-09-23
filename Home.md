@@ -2,7 +2,7 @@
 
 The Common Hosted Email Service is a highly available microservice designed to reliably deliver and manage email messages using NodeMailer.
 
-Automate the submission of single or bulk email notifications and merge those emails with your beautiful html templates. Check your email before sending with a preview feature and check the status of emails after you send them or choose to delete emails you sent with a specified time delay from the message queue.
+Automate the submission of single or bulk email notifications and merge those emails with your beautiful personalized HTML templates. CHES lets you preview your emails before sending them, check the status of your sent emails and schedule emails to be sent at a later time and more.
 
 ## Getting Started
 
