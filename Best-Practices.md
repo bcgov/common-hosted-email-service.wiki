@@ -2,7 +2,7 @@
 
 Behind the scenes, the Common Hosted Email Service dispatches SMTP email messages to the `apps.smtp.gov.bc.ca` SMTP server which is managed by OCIO. Before you consider using CHES for your line of business needs, please review the following information regarding the best practices and general fair use limits for the `apps.smtp.gov.bc.ca` SMTP server.
 
-**There is a change to our onboarding process for the hosted CHES service. Before requesting your API credentials through GETOK, you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider). Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
+**There is a change to our onboarding process for the hosted CHES service. Before requesting your API credentials through the [API Services Portal](https://api.gov.bc.ca/devportal/api-directory), you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider). Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
 
 ## Resources
 
