@@ -6,7 +6,7 @@ Automate the submission of single or bulk email notifications and merge those em
 
 ## Getting Started
 
-**There is a change to the onboarding process for the BC Government's hosted CHES service. If will be calling the CHES API from outside the SPANBC network (for example if your application is not running on OpenShift and is hosted on Azure or AWS cloud) you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider) before requesting your API credentials. Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
+**There is a change to the onboarding process for the BC Government's hosted CHES service. If you will be calling the CHES API from outside the SPANBC network (for example if your application is not running on OpenShift and is hosted on Azure or AWS cloud) you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider) before requesting your API credentials. Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
 
 If you would like to learn about this service and find out how to get access to use it please refer to the following:  
 
