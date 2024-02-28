@@ -22,5 +22,8 @@ Below is a rough outline of the features that we are targeting for CHES.
 * [x] Promote stuck or delayed emails to immediately dispatch
 * [x] CORS and CSR security header support
 * [ ] Add validation error number definitions
+* [ ] Update FK cascade triggers
+* [ ] Fix bug on cancel requests
+* [ ] Fix bug on app shutdown behaviour
 * [ ] Message only (bodyless) email support
 * [ ] Implement rate limiting support
