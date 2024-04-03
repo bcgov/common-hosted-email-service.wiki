@@ -18,8 +18,8 @@ Automate the submission of single or bulk email notifications and merge those em
 > If you are calling CHES from **outside** the SPANBC network (for example, if your application is hosted on Azure or AWS), you must first consult with OCIO Messaging (our underlying SMTP service provider) before requesting access to CHES. Failure to contact OCIO may affect your access to CHES.
 >
 > You can book a consultation via either of the following: 
-> * iStore request, via your service desk: Office Productivity > Consulting Services > Messaging and Collaboration - Consulting
-> * [mcs@gov.bc.ca](mailto:mcs@gov.bc.ca)
+> * **iStore request, via your service desk:** Office Productivity > Consulting Services > Messaging and Collaboration - Consulting
+> * **Email:** [mcs@gov.bc.ca](mailto:mcs@gov.bc.ca)
 >
 > No prior consultation is required if your application is already on SPANBC (e.g. OpenShift); just make sure you indicate this in your API Services Portal request.
 
