@@ -12,7 +12,7 @@ Before you consider using CHES for your line of business needs, please review th
 
 When using CHES, only government messages are allowed. You should only be using domains that OCIO Exchange hosts such as `@gov.bc.ca` or one of the other 60 plus domains that they manage. If you have requirements to send emails outside of that, please note that OCIO will not be updating their core SPF, DMARC or DKIM records with client server IPs as that is not permitted.
 
-Requests to CHES API must originate from an IP address within the BC Government's SPANBC network. If your application is hosted outside it (for example, in AWS or Azure), or if you want to use a separate or existing hosted domain, you will have to contact OCIO Messaging.
+**Requests to the CHES API must originate from an IP address within the BC Government's SPANBC network.** If your application is hosted outside it (for example, in AWS or Azure), or if you want to use a separate or existing hosted domain, you will have to contact OCIO Messaging.
 
 [Booking a consultation with OCIO Messaging](Home#calling-ches-from-outside-the-bc-gov-network)
 
