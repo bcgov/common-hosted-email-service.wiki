@@ -9,19 +9,19 @@ Automate the submission of single or bulk email notifications and merge those em
 ### Onboarding
 
 [More info on the onboarding process](https://bcgov.github.io/common-service-showcase/onboarding/aps.html)
+<br /><br />
 
-### Calling CHES from outside the BC Gov network?
-
-**Requests to the CHES API must originate from within the BC Government's SPANBC network.**
-
-If you are calling CHES from **outside** the SPANBC network (for example, if your application is hosted on Azure or AWS), you must first consult with OCIO Messaging (our underlying SMTP service provider) before requesting access to CHES. Failure to contact OCIO may affect your access to CHES.
-
-You can book a consultation via either of the following: 
-* iStore request, via your service desk
-	* Office Productivity > Consulting Services > Messaging and Collaboration - Consulting
-* [mcs@gov.bc.ca](mailto:mcs@gov.bc.ca)
-
-No prior consultation is required if your application is already on SPANBC (e.g. OpenShift); just make sure you indicate this in your API Services Portal request.
+> [!NOTE]
+> ### Calling CHES from outside the BC Gov network?
+> **Requests to the CHES API must originate from within the BC Government's SPANBC network.**
+>
+> If you are calling CHES from **outside** the SPANBC network (for example, if your application is hosted on Azure or AWS), you must first consult with OCIO Messaging (our underlying SMTP service provider) before requesting access to CHES. Failure to contact OCIO may affect your access to CHES.
+>
+> You can book a consultation via either of the following: 
+> * iStore request, via your service desk: Office Productivity > Consulting Services > Messaging and Collaboration - Consulting
+> * [mcs@gov.bc.ca](mailto:mcs@gov.bc.ca)
+>
+> No prior consultation is required if your application is already on SPANBC (e.g. OpenShift); just make sure you indicate this in your API Services Portal request.
 
 ### More info
 
