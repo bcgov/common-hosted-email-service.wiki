@@ -6,7 +6,26 @@ Automate the submission of single or bulk email notifications and merge those em
 
 ## Getting Started
 
-**There is a change to the onboarding process for the BC Government's hosted CHES service. If you will be calling the CHES API from outside the SPANBC network (for example if your application is not running on OpenShift and is hosted on Azure or AWS cloud) you must make an IStore request for a consultation with OCIO Messaging (the underlying SMTP service provider) before requesting your API credentials. Book your consultation through your service desk (Office Productivity > Consulting Services > Messaging and Collaboration - Consulting) or email <a href="mailto:mcs@gov.bc.ca">mcs@gov.bc.ca</a>.**
+### Onboarding
+
+[More info on the onboarding process](https://bcgov.github.io/common-service-showcase/onboarding/aps.html)
+
+### Calling CHES from outside the BC Gov network?
+
+**Requests to the CHES API must originate from within the BC Government's SPANBC network.**
+
+If you are calling CHES from **outside** the SPANBC network (for example, if your application is hosted on Azure or AWS), you must first consult with OCIO Messaging (our underlying SMTP service provider) before requesting access to CHES.
+
+You can book a consultation via either of the following: 
+* iStore request, via your service desk
+	* Office Productivity > Consulting Services > Messaging and Collaboration - Consulting
+* [mcs@gov.bc.ca](mailto:mcs@gov.bc.ca)
+
+No prior consultation is required if your application is already on SPANBC (e.g. OpenShift); just make sure you indicate this in your API Services Portal request.
+
+Failure to contact OCIO may affect your access to CHES.
+
+### More info
 
 If you would like to learn about this service and find out how to get access to use it please refer to the following:  
 
@@ -14,8 +33,6 @@ If you would like to learn about this service and find out how to get access to 
 :page_facing_up: [Showcase Application](https://chess-prod-master.apps.silver.devops.gov.bc.ca/)  
 :page_facing_up: [Performance Dashboard](https://ches-metabase.apps.silver.devops.gov.bc.ca/public/dashboard/6f388f95-dba7-4632-be4c-8855ee645f31)  
 :page_facing_up: [Best Practices](Best-Practices)
-
-> Read more about the [Onboarding Process](https://github.com/bcgov/nr-get-token/wiki/Onboarding-Process)
 
 ## Features
 
