@@ -29,9 +29,8 @@ If you would like to learn about this service and find out how to get access to 
 
 :page_facing_up: [API Documentation](https://ches.api.gov.bc.ca/api/v1/docs/)  
 :page_facing_up: [Showcase Application](https://chess-prod-master.apps.silver.devops.gov.bc.ca/)  
-:page_facing_up: [Performance Dashboard](https://ches-metabase.apps.silver.devops.gov.bc.ca/public/dashboard/6f388f95-dba7-4632-be4c-8855ee645f31)  
 :page_facing_up: [Best Practices](Best-Practices)
-
+<!--:page_facing_up: [Performance Dashboard](https://ches-metabase.apps.silver.devops.gov.bc.ca/public/dashboard/6f388f95-dba7-4632-be4c-8855ee645f31) -->
 ## Features
 
 - Send single or bulk email notifications with optional scheduled delays
