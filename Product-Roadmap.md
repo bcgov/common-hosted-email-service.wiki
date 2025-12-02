@@ -1,6 +1,6 @@
 # Product Roadmap
 
-Below is a rough outline of the features that we are targeting for CHES.
+The Common Services team is not actively developing new features at this time. All feature development and contributions are paused. The roadmap will be revisited when additional resources become available. For more info, please reach out to NR Common Service team @ NRM.CommonServiceShowcase@gov.bc.ca
 
 ## v0.1.0 - PoC: Direct Email
 
