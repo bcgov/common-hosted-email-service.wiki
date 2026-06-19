@@ -9,7 +9,6 @@ Automate the submission of single or bulk email notifications and merge those em
 ### Onboarding
 
 [More info on the onboarding process](https://bcgov.github.io/common-service-showcase/onboarding/aps.html)
-<br /><br />
 
 > [!NOTE]
 > ### Calling CHES from outside the BC Gov network?
@@ -45,5 +44,6 @@ We are still working on new features! Please see the project [Product Roadmap](P
 ## Contacts
 
 CHES is developed by the [Common Services Team](https://bcgov.github.io/common-service-showcase/).  
-Email: NR.CommonServiceShowcase@gov.bc.ca  
-Community help: [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/nr-common-services-showcase)
+
+**Email:** NR.CommonServiceShowcase@gov.bc.ca  
+**Community help:** [MS Teams channel](https://teams.microsoft.com/l/channel/19%3A36c3b215337f401ea69793ec88b77b21%40thread.tacv2/CDOGS%20and%20CHES?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
